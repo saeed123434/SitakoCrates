@@ -1,44 +1,52 @@
-# SitakoCrates
+<div dir="rtl">
 
-> Next-gen Crate System for Paper 1.20.1 with per-player holograms, floating custom-head centerpieces, key items, and animations.
+# SitakoCrates 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `15 main / 1 test`
+> پلاگین کریت (صندوق جوایز) مدرن برای Paper 1.20.1 با هولوگرام اختصاصی هر بازیکن، هد شناور، کلید سفارشی و انیمیشن‌های متنوع
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `15 اصلی / 1 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Turns physical world blocks into interactive reward crates (`/crate`, `/crates`) with floating custom-head centerpieces and live per-player holograms. Players preview drop tables and open crates with custom keys using multiple animated spin/reveal styles.
+بلوک‌های دلخواه در دنیا را به صندوق‌های جایزه تعاملی (`/crate`, `/crates`) با هدهای سه‌بعدی شناور و هولوگرام اختصاصی تبدیل می‌کند. بازیکنان می‌توانند شانس و لیست جوایز را قبل از باز کردن ببینند و با کلیدهای اختصاصی و انیمیشن‌های جذاب جوایز خود را دریافت کنند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Live per-player holograms and floating custom player-head centerpieces.
-- Multiple opening animations (roulette, burst, instant) and visual reward preview GUIs.
-- Custom physical/virtual crate keys and weighted loot tables.
+- هولوگرام زنده و هدهای سفارشی شناور بالای هر کریت.
+- انیمیشن‌های متنوع باز شدن صندوق و منوی پیش‌نمایش جوایز و درصد شانس.
+- پشتیبانی از کلیدهای فیزیکی و آیتم‌های کاستوم.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/crate` | `/crate <create|additem|addcmd|edit|givekey|giveall|takekey|setnonduplicate|setanimation|setdesc|setlevel|setaccent|sethead|setkeyhead|remove|reload|keys|massopen>` | Manage SitakoCrates, visuals, loot tables, and custom head keys |
 | `/crates` | `/crates [menu|keys]` | Open the SitakoCrates menu or check your keys |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakocrates.use` | `true` | Allows players to open crates, preview rewards, and check keys |
 | `sitakocrates.admin` | `op` | Administrative permission to manage crates, visuals, and keys |
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
