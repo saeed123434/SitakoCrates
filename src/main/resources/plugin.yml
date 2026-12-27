@@ -1,0 +1,23 @@
+name: SitakoCrates
+version: 1.0.0
+main: com.sitakocrates.SitakoCratesPlugin
+api-version: '1.20'
+author: Sitako
+description: Next-Gen Crate System with Live Per-Player Holograms, Floating Head Centerpieces, Custom Head Keys & Multiple Animations for Paper 1.20.1
+
+commands:
+  crate:
+    description: Manage SitakoCrates, visuals, loot tables, and custom head keys
+    aliases: [sitakocrate, scrates, chestroulette]
+    usage: /crate <create|additem|addcmd|edit|givekey|giveall|takekey|setnonduplicate|setanimation|setdesc|setlevel|setaccent|sethead|setkeyhead|remove|reload|keys|massopen>
+  crates:
+    description: Open the SitakoCrates menu or check your keys
+    usage: /crates [menu|keys]
+
+permissions:
+  sitakocrates.use:
+    description: Allows players to open crates, preview rewards, and check keys
+    default: true
+  sitakocrates.admin:
+    description: Administrative permission to manage crates, visuals, and keys
+    default: op
